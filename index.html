@@ -1,0 +1,1100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beaute Nail Spa Winchester Rd | Elegant Nail Salon & Spa in NJ</title>
+  <meta name="description" content="Beaute Nail Spa Winchester Rd — elegant, luxury nail salon & spa experience in NJ. Book an appointment or request a quote via email." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- IonIcons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            sans: ['Lato', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'Noto Sans', 'Liberation Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              primary: '#064e3b',
+              secondary: '#ecfdf5',
+              accent: '#10b981',
+            },
+          },
+          boxShadow: {
+            'lux': '0 18px 50px -20px rgba(0,0,0,0.55)',
+            'lift': '0 20px 40px -24px rgba(2, 44, 34, 0.55)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body {  width: 100%; }
+    /* subtle premium grain */
+    .grain::before{
+      content:"";
+      position:absolute; inset:0;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+      mix-blend-mode: overlay;
+      opacity:.18;
+      pointer-events:none;
+    }
+    /* simple reveal animation (CSS transitions only) */
+    .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.is-inview { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+
+<body class="bg-white text-gray-900 font-sans antialiased selection:bg-brand-accent/30 selection:text-gray-900" style="width: 100%;">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-[#041f17]/85 backdrop-blur supports-[backdrop-filter]:bg-[#041f17]/70">
+    <nav class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Primary">
+      <div class="flex h-16 items-center justify-between">
+        <!-- Brand -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="relative grid h-10 w-10 place-items-center rounded-xl bg-white/10 ring-1 ring-white/10 overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-br from-brand-accent/35 via-white/5 to-transparent"></div>
+            <ion-icon name="sparkles-outline" class="text-white text-[20px]"></ion-icon>
+          </div>
+          <div class="leading-tight">
+            <div class="font-display text-white text-[15px] sm:text-[16px] tracking-wide">
+              Beaute Nail Spa
+            </div>
+            <div class="text-[11px] text-white/70 -mt-0.5 tracking-[0.2em] uppercase">
+              Winchester Rd · NJ
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex items-center gap-8">
+          <a class="text-sm text-white/80 hover:text-white transition-colors" href="#services">Services</a>
+          <a class="text-sm text-white/80 hover:text-white transition-colors" href="#about">About</a>
+          <a class="text-sm text-white/80 hover:text-white transition-colors" href="#reviews">Reviews</a>
+          <a class="text-sm text-white/80 hover:text-white transition-colors" href="#gallery">Gallery</a>
+          <a class="text-sm text-white/80 hover:text-white transition-colors" href="#faq">FAQ</a>
+          <a class="text-sm text-white/80 hover:text-white transition-colors" href="#contact">Contact</a>
+        </div>
+
+        <!-- CTA -->
+        <div class="flex items-center gap-3">
+          <a href="mailto:mirabellasalon1@aol.com?subject=Appointment%20Request%20-%20Beaute%20Nail%20Spa%20Winchester%20Rd"
+             class="hidden sm:inline-flex h-11 items-center justify-center rounded-xl bg-brand-accent px-4 text-sm font-bold text-[#041f17] shadow-lux shadow-brand-accent/20 ring-1 ring-white/10 hover:bg-[#12c48b] transition-colors">
+            Get Quote
+          </a>
+
+          <!-- Mobile menu button -->
+          <button id="menuBtn"
+                  class="md:hidden inline-flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 ring-1 ring-white/10 text-white hover:bg-white/15 transition"
+                  aria-label="Open menu"
+                  aria-controls="mobileMenu"
+                  aria-expanded="false">
+            <ion-icon name="menu-outline" class="text-[22px]"></ion-icon>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu (Tailwind native pattern: hidden + toggle) -->
+      <div id="mobileMenu" class="md:hidden hidden pb-4">
+        <div class="mt-2 rounded-2xl bg-white/5 ring-1 ring-white/10 overflow-hidden">
+          <div class="grid gap-1 p-2">
+            <a class="h-12 rounded-xl px-3 flex items-center text-sm text-white/85 hover:text-white hover:bg-white/10 transition" href="#services">Services</a>
+            <a class="h-12 rounded-xl px-3 flex items-center text-sm text-white/85 hover:text-white hover:bg-white/10 transition" href="#about">About</a>
+            <a class="h-12 rounded-xl px-3 flex items-center text-sm text-white/85 hover:text-white hover:bg-white/10 transition" href="#reviews">Reviews</a>
+            <a class="h-12 rounded-xl px-3 flex items-center text-sm text-white/85 hover:text-white hover:bg-white/10 transition" href="#gallery">Gallery</a>
+            <a class="h-12 rounded-xl px-3 flex items-center text-sm text-white/85 hover:text-white hover:bg-white/10 transition" href="#faq">FAQ</a>
+            <a class="h-12 rounded-xl px-3 flex items-center text-sm text-white/85 hover:text-white hover:bg-white/10 transition" href="#contact">Contact</a>
+            <div class="p-2">
+              <a href="mailto:mirabellasalon1@aol.com?subject=Appointment%20Request%20-%20Beaute%20Nail%20Spa%20Winchester%20Rd"
+                 class="inline-flex h-12 w-full items-center justify-center rounded-xl bg-brand-accent px-4 text-sm font-bold text-[#041f17] ring-1 ring-white/10 hover:bg-[#12c48b] transition-colors">
+                Get Quote
+              </a>
+              <p class="mt-2 text-xs text-white/60 text-center">Email: mirabellasalon1@aol.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="w-full">
+    <!-- Hero -->
+    <section class="relative min-h-[92vh] flex items-stretch">
+      <!-- Background -->
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1596920566829-d73adfc0fba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBuYWlsfGVufDF8MHx8fDE3NzA4OTczOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+          alt="Luxury nail salon service"
+          class="h-full w-full object-cover"
+        />
+        <div class="absolute inset-0 bg-[#041f17]/80"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-black/35 via-transparent to-black/45"></div>
+        <div class="absolute inset-0 grain"></div>
+      </div>
+
+      <!-- Content -->
+      <div class="relative w-full">
+        <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="pt-16 sm:pt-20 lg:pt-24 pb-12 lg:pb-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+              <div class="lg:col-span-7">
+                <div class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 ring-1 ring-white/10 text-white/85 text-xs tracking-wide">
+                  <ion-icon name="leaf-outline" class="text-[16px] text-brand-accent"></ion-icon>
+                  Elegant & Luxury Nail Salon + Spa Experience
+                </div>
+
+                <h1 class="mt-6 font-display text-white text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+                  Elevated nails. Calm, immaculate details.
+                </h1>
+
+                <p class="mt-5 text-white/80 text-base sm:text-lg leading-relaxed max-w-2xl">
+                  Beaute Nail Spa Winchester Rd — a refined nail salon and spa experience in New Jersey. Clean finishes, modern care, and a boutique atmosphere designed to feel effortless.
+                </p>
+
+                <div class="mt-8 flex flex-col sm:flex-row gap-3">
+                  <a href="#contact"
+                     class="inline-flex h-12 items-center justify-center rounded-xl bg-brand-accent px-6 text-sm font-bold text-[#041f17] shadow-lux shadow-brand-accent/25 ring-1 ring-white/10 hover:bg-[#12c48b] transition-colors">
+                    Request an Appointment
+                  </a>
+                  <a href="#services"
+                     class="inline-flex h-12 items-center justify-center rounded-xl bg-white/10 px-6 text-sm font-bold text-white ring-1 ring-white/15 hover:bg-white/15 transition">
+                    Explore Services
+                  </a>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-2xl">
+                  <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+                    <div class="flex items-start gap-3">
+                      <div class="grid h-10 w-10 place-items-center rounded-xl bg-brand-accent/15 ring-1 ring-brand-accent/25">
+                        <ion-icon name="shield-checkmark-outline" class="text-[20px] text-brand-accent"></ion-icon>
+                      </div>
+                      <div>
+                        <div class="text-white font-bold text-sm">Clean, Polished Standards</div>
+                        <div class="text-white/65 text-xs mt-1">A premium, detail-first approach.</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+                    <div class="flex items-start gap-3">
+                      <div class="grid h-10 w-10 place-items-center rounded-xl bg-brand-accent/15 ring-1 ring-brand-accent/25">
+                        <ion-icon name="star-outline" class="text-[20px] text-brand-accent"></ion-icon>
+                      </div>
+                      <div>
+                        <div class="text-white font-bold text-sm">5‑Star Experience Focus</div>
+                        <div class="text-white/65 text-xs mt-1">Designed to feel elevated & calm.</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+                    <div class="flex items-start gap-3">
+                      <div class="grid h-10 w-10 place-items-center rounded-xl bg-brand-accent/15 ring-1 ring-brand-accent/25">
+                        <ion-icon name="time-outline" class="text-[20px] text-brand-accent"></ion-icon>
+                      </div>
+                      <div>
+                        <div class="text-white font-bold text-sm">Appointment-Friendly</div>
+                        <div class="text-white/65 text-xs mt-1">Quick scheduling via email.</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Communication status (from provided Description; no added claims) -->
+                <div class="mt-8 rounded-2xl bg-black/25 ring-1 ring-white/10 p-5">
+                  <div class="flex items-start gap-3">
+                    <ion-icon name="mail-unread-outline" class="text-[20px] text-white/80 mt-0.5"></ion-icon>
+                    <div>
+                      <p class="text-sm text-white/85 font-bold">Outreach status (internal note)</p>
+                      <ul class="mt-2 text-sm text-white/70 space-y-1">
+                        <li>Initial email sent</li>
+                        <li>Follow-up 1 sent</li>
+                        <li>Final follow-up sent; Blocklisted - Unsubscribed / suppressed</li>
+                      </ul>
+                      <p class="mt-3 text-xs text-white/55">
+                        For inquiries, please email directly.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Hero side card -->
+              <div class="lg:col-span-5">
+                <div class="rounded-3xl overflow-hidden bg-white/5 ring-1 ring-white/10 shadow-lux">
+                  <div class="relative h-56 sm:h-64">
+                    <img
+                      src="https://images.unsplash.com/photo-1693776528414-107d27179b93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBuYWlsfGVufDF8MHx8fDE3NzA4OTczOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+                      alt="Luxury manicure detail"
+                      class="absolute inset-0 h-full w-full object-cover"
+                    />
+                    <div class="absolute inset-0 bg-[#041f17]/55"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                      <div class="flex items-center justify-between gap-3">
+                        <div>
+                          <p class="text-white font-display text-xl">Signature Finish</p>
+                          <p class="text-white/70 text-sm">Modern, clean, understated luxury.</p>
+                        </div>
+                        <div class="hidden sm:grid h-11 w-11 place-items-center rounded-2xl bg-white/10 ring-1 ring-white/15">
+                          <ion-icon name="diamond-outline" class="text-white text-[20px]"></ion-icon>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="p-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                      <a href="mailto:mirabellasalon1@aol.com?subject=Booking%20Request%20-%20Beaute%20Nail%20Spa%20Winchester%20Rd"
+                         class="inline-flex h-12 items-center justify-center rounded-xl bg-brand-primary px-4 text-sm font-bold text-white ring-1 ring-white/10 hover:bg-[#075a44] transition">
+                        Email to Book
+                      </a>
+                      <a href="#gallery"
+                         class="inline-flex h-12 items-center justify-center rounded-xl bg-white/10 px-4 text-sm font-bold text-white ring-1 ring-white/15 hover:bg-white/15 transition">
+                        View Gallery
+                      </a>
+                    </div>
+
+                    <div class="mt-5 rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+                      <div class="flex items-start gap-3">
+                        <div class="grid h-10 w-10 place-items-center rounded-xl bg-brand-accent/15 ring-1 ring-brand-accent/25">
+                          <ion-icon name="location-outline" class="text-brand-accent text-[20px]"></ion-icon>
+                        </div>
+                        <div>
+                          <p class="text-white font-bold text-sm">New Jersey</p>
+                          <p class="text-white/70 text-sm">Serving clients seeking an elegant, luxury vibe.</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <p class="mt-4 text-xs text-white/55">
+                      Category: nail salons and spas
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trust Bar -->
+          <div class="pb-12 lg:pb-16">
+            <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 overflow-hidden">
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-0">
+                <div class="p-6 md:p-7 border-b md:border-b-0 md:border-r border-white/10">
+                  <div class="flex items-center gap-3">
+                    <div class="grid h-11 w-11 place-items-center rounded-2xl bg-white/10 ring-1 ring-white/10">
+                      <ion-icon name="sparkles-outline" class="text-white text-[20px]"></ion-icon>
+                    </div>
+                    <div>
+                      <p class="text-white font-bold text-sm">Luxury-first ambiance</p>
+                      <p class="text-white/65 text-sm">Premium design, calm energy.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-6 md:p-7 border-b md:border-b-0 md:border-r border-white/10">
+                  <div class="flex items-center gap-3">
+                    <div class="grid h-11 w-11 place-items-center rounded-2xl bg-white/10 ring-1 ring-white/10">
+                      <ion-icon name="hand-left-outline" class="text-white text-[20px]"></ion-icon>
+                    </div>
+                    <div>
+                      <p class="text-white font-bold text-sm">Detail-led finishing</p>
+                      <p class="text-white/65 text-sm">Clean lines, refined look.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-6 md:p-7">
+                  <div class="flex items-center gap-3">
+                    <div class="grid h-11 w-11 place-items-center rounded-2xl bg-white/10 ring-1 ring-white/10">
+                      <ion-icon name="mail-outline" class="text-white text-[20px]"></ion-icon>
+                    </div>
+                    <div>
+                      <p class="text-white font-bold text-sm">Direct email inquiries</p>
+                      <p class="text-white/65 text-sm">Fast, simple requests.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="bg-brand-secondary">
+      <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+          <div class="max-w-2xl reveal">
+            <p class="text-xs tracking-[0.25em] uppercase text-brand-primary/70 font-bold">Services</p>
+            <h2 class="mt-3 font-display text-3xl sm:text-4xl text-gray-900 tracking-tight">
+              Boutique services, thoughtfully delivered
+            </h2>
+            <p class="mt-4 text-gray-700 leading-relaxed">
+              Choose the experience that matches your day—polished essentials, elevated details, and relaxing spa moments.
+              (Service availability varies—email for scheduling.)
+            </p>
+          </div>
+
+          <div class="reveal">
+            <a href="#contact"
+               class="inline-flex h-12 items-center justify-center rounded-xl bg-brand-primary px-6 text-sm font-bold text-white ring-1 ring-black/5 hover:bg-[#075a44] transition">
+              Request Availability
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
+          <!-- Card 1 -->
+          <article class="group rounded-3xl bg-white ring-1 ring-black/5 shadow-sm hover:shadow-lift transition-all duration-300 reveal">
+            <div class="p-6">
+              <div class="flex items-start justify-between gap-4">
+                <div class="grid h-12 w-12 place-items-center rounded-2xl bg-brand-secondary ring-1 ring-brand-primary/10">
+                  <ion-icon name="color-palette-outline" class="text-[22px] text-brand-primary"></ion-icon>
+                </div>
+                <div class="text-right">
+                  <span class="inline-flex items-center rounded-full bg-brand-secondary px-3 py-1 text-xs font-bold text-brand-primary ring-1 ring-brand-primary/10">
+                    Most Requested
+                  </span>
+                </div>
+              </div>
+
+              <h3 class="mt-5 text-xl font-display text-gray-900">Manicure Finishes</h3>
+              <p class="mt-2 text-gray-700">
+                Clean shaping and a refined finish for a modern, understated look.
+              </p>
+
+              <ul class="mt-4 space-y-2 text-sm text-gray-700">
+                <li class="flex gap-2">
+                  <ion-icon name="checkmark-circle-outline" class="text-brand-accent text-[18px] mt-0.5"></ion-icon>
+                  Cuticle care + smooth prep
+                </li>
+                <li class="flex gap-2">
+                  <ion-icon name="checkmark-circle-outline" class="text-brand-accent text-[18px] mt-0.5"></ion-icon>
+                  Color-forward options
+                </li>
+                <li class="flex gap-2">
+                  <ion-icon name="checkmark-circle-outline" class="text-brand-accent text-[18px] mt-0.5"></ion-icon>
+                  High-gloss finishing touch
+                </li>
+              </ul>
+            </div>
+
+            <div class="relative h-40 overflow-hidden rounded-b-3xl">
+              <img src="https://images.unsplash.com/photo-1650176491728-a5e6edd08575?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwxfHxuYWlsJTIwc2Fsb25zfGVufDF8MHx8fDE3NzA4OTczOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+                   alt="Manicure service"
+                   class="h-full w-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#041f17]/35 to-transparent"></div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="group rounded-3xl bg-white ring-1 ring-black/5 shadow-sm hover:shadow-lift transition-all duration-300 reveal">
+            <div class="p-6">
+              <div class="grid h-12 w-12 place-items-center rounded-2xl bg-brand-secondary ring-1 ring-brand-primary/10">
+                <ion-icon name="flower-outline" class="text-[22px] text-brand-primary"></ion-icon>
+              </div>
+
+              <h3 class="mt-5 text-xl font-display text-gray-900">Spa Moments</h3>
+              <p class="mt-2 text-gray-700">
+                A quieter, more restorative experience—built around comfort and care.
+              </p>
+
+              <ul class="mt-4 space-y-2 text-sm text-gray-700">
+                <li class="flex gap-2">
+                  <ion-icon name="checkmark-circle-outline" class="text-brand-accent text-[18px] mt-0.5"></ion-icon>
+                  Relaxation-focused pacing
+                </li>
+                <li class="flex gap-2">
+                  <ion-icon name="checkmark-circle-outline" class="text-brand-accent text-[18px] mt-0.5"></ion-icon>
+                  Soft-touch finishing
+                </li>
+                <li class="flex gap-2">
+                  <ion-icon name="checkmark-circle-outline" class="text-brand-accent text-[18px] mt-0.5"></ion-icon>
+                  Boutique atmosphere
+                </li>
+              </ul>
+            </div>
+
+            <div class="relative h-40 overflow-hidden rounded-b-3xl">
+              <img src="https://images.unsplash.com/photo-1648241815778-fdc8daf0d6ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwyfHxuYWlsJTIwc2Fsb25zfGVufDF8MHx8fDE3NzA4OTczOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+                   alt="Spa nail care"
+                   class="h-full w-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#041f17]/35 to-transparent"></div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="group rounded-3xl bg-white ring-1 ring-black/5 shadow-sm hover:shadow-lift transition-all duration-300 reveal">
+            <div class="p-6">
+              <div class="grid h-12 w-12 place-items-center rounded-2xl bg-brand-secondary ring-1 ring-brand-primary/10">
+                <ion-icon name="sparkles" class="text-[22px] text-brand-primary"></ion-icon>
+              </div>
+
+              <h3 class="mt-5 text-xl font-display text-gray-900">Signature Add‑Ons</h3>
+              <p class="mt-2 text-gray-700">
+                Small upgrades that make the final result feel bespoke and photo-ready.
+              </p>
+
+              <ul class="mt-4 space-y-2 text-sm text-gray-700">
+                <li class="flex gap-2">
+                  <ion-icon name="checkmark-circle-outline" class="text-brand-accent text-[18px] mt-0.5"></ion-icon>
+                  Refined detailing
+                </li>
+                <li class="flex gap-2">
+                  <ion-icon name="checkmark-circle-outline" class="text-brand-accent text-[18px] mt-0.5"></ion-icon>
+                  Finish enhancements
+                </li>
+                <li class="flex gap-2">
+                  <ion-icon name="checkmark-circle-outline" class="text-brand-accent text-[18px] mt-0.5"></ion-icon>
+                  Custom look guidance
+                </li>
+              </ul>
+            </div>
+
+            <div class="relative h-40 overflow-hidden rounded-b-3xl">
+              <img src="https://images.unsplash.com/photo-1667207229961-08f191f43543?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwzfHxuYWlsJTIwc2Fsb25zfGVufDF8MHx8fDE3NzA4OTczOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+                   alt="Nail detailing"
+                   class="h-full w-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#041f17]/35 to-transparent"></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-6 rounded-3xl bg-white ring-1 ring-black/5 p-6 sm:p-7 reveal">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+            <div class="flex items-start gap-3">
+              <div class="grid h-12 w-12 place-items-center rounded-2xl bg-brand-secondary ring-1 ring-brand-primary/10">
+                <ion-icon name="information-circle-outline" class="text-[22px] text-brand-primary"></ion-icon>
+              </div>
+              <div>
+                <p class="text-gray-900 font-bold">Service confirmation</p>
+                <p class="text-gray-700 text-sm">
+                  For exact service options and scheduling, email us and share your preferred date/time.
+                </p>
+              </div>
+            </div>
+            <a href="mailto:mirabellasalon1@aol.com?subject=Service%20Availability%20-%20Beaute%20Nail%20Spa%20Winchester%20Rd"
+               class="inline-flex h-12 items-center justify-center rounded-xl bg-brand-accent px-6 text-sm font-bold text-[#041f17] ring-1 ring-black/5 hover:bg-[#12c48b] transition-colors">
+              Email for Availability
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Why Us + Stats Grid -->
+    <section id="about" class="bg-white">
+      <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6 reveal">
+            <div class="relative overflow-hidden rounded-3xl ring-1 ring-black/5 shadow-sm">
+              <img
+                src="https://images.unsplash.com/photo-1667207229735-266c430cca15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHw0fHxuYWlsJTIwc2Fsb25zfGVufDF8MHx8fDE3NzA4OTczOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+                alt="Nail salon team at work"
+                class="h-[360px] sm:h-[440px] w-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-tr from-[#041f17]/20 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4">
+                <div class="rounded-2xl bg-white/80 backdrop-blur px-4 py-3 ring-1 ring-black/5">
+                  <div class="flex items-center gap-2 text-sm font-bold text-gray-900">
+                    <ion-icon name="sparkles-outline" class="text-brand-primary text-[18px]"></ion-icon>
+                    Crafted for an elegant, luxury vibe
+                  </div>
+                  <p class="mt-1 text-xs text-gray-700">
+                    Modern finishes, clean design, and a calm client experience.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 reveal">
+            <p class="text-xs tracking-[0.25em] uppercase text-brand-primary/70 font-bold">About</p>
+            <h2 class="mt-3 font-display text-3xl sm:text-4xl text-gray-900 tracking-tight">
+              Where beauty feels effortless
+            </h2>
+            <p class="mt-4 text-gray-700 leading-relaxed">
+              Beaute Nail Spa Winchester Rd is designed around a simple promise: a clean, elevated result in an atmosphere
+              that feels calm and considered. From the first touch to the final finish, we prioritize polish, comfort, and
+              modern luxury.
+            </p>
+
+            <!-- Stats grid (no invented numbers) -->
+            <div class="mt-8 rounded-3xl bg-brand-secondary ring-1 ring-brand-primary/10 p-6 sm:p-7">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="font-display text-xl text-gray-900">What you can expect</h3>
+                <span class="inline-flex items-center gap-1 rounded-full bg-white px-3 py-1 text-xs font-bold text-brand-primary ring-1 ring-black/5">
+                  <ion-icon name="shield-checkmark-outline" class="text-[16px]"></ion-icon>
+                  Premium Standard
+                </span>
+              </div>
+
+              <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="rounded-2xl bg-white ring-1 ring-black/5 p-5">
+                  <div class="flex items-start gap-3">
+                    <div class="grid h-10 w-10 place-items-center rounded-xl bg-brand-secondary ring-1 ring-brand-primary/10">
+                      <ion-icon name="scan-outline" class="text-brand-primary text-[18px]"></ion-icon>
+                    </div>
+                    <div>
+                      <p class="text-sm font-bold text-gray-900">Precision-led prep</p>
+                      <p class="mt-1 text-sm text-gray-700">Clean foundation for a smoother finish.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="rounded-2xl bg-white ring-1 ring-black/5 p-5">
+                  <div class="flex items-start gap-3">
+                    <div class="grid h-10 w-10 place-items-center rounded-xl bg-brand-secondary ring-1 ring-brand-primary/10">
+                      <ion-icon name="water-outline" class="text-brand-primary text-[18px]"></ion-icon>
+                    </div>
+                    <div>
+                      <p class="text-sm font-bold text-gray-900">Spa calm</p>
+                      <p class="mt-1 text-sm text-gray-700">A more relaxing pace and feel.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="rounded-2xl bg-white ring-1 ring-black/5 p-5">
+                  <div class="flex items-start gap-3">
+                    <div class="grid h-10 w-10 place-items-center rounded-xl bg-brand-secondary ring-1 ring-brand-primary/10">
+                      <ion-icon name="diamond-outline" class="text-brand-primary text-[18px]"></ion-icon>
+                    </div>
+                    <div>
+                      <p class="text-sm font-bold text-gray-900">Elegant results</p>
+                      <p class="mt-1 text-sm text-gray-700">Understated, luxury-forward style.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="rounded-2xl bg-white ring-1 ring-black/5 p-5">
+                  <div class="flex items-start gap-3">
+                    <div class="grid h-10 w-10 place-items-center rounded-xl bg-brand-secondary ring-1 ring-brand-primary/10">
+                      <ion-icon name="mail-outline" class="text-brand-primary text-[18px]"></ion-icon>
+                    </div>
+                    <div>
+                      <p class="text-sm font-bold text-gray-900">Direct contact</p>
+                      <p class="mt-1 text-sm text-gray-700">Email-based booking & requests.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-7 flex flex-col sm:flex-row gap-3">
+              <a href="#gallery" class="inline-flex h-12 items-center justify-center rounded-xl bg-brand-primary px-6 text-sm font-bold text-white ring-1 ring-black/5 hover:bg-[#075a44] transition">
+                Browse Gallery
+              </a>
+              <a href="#contact" class="inline-flex h-12 items-center justify-center rounded-xl bg-white px-6 text-sm font-bold text-brand-primary ring-1 ring-brand-primary/20 hover:bg-brand-secondary transition">
+                Contact Us
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="reviews" class="bg-[#041f17]">
+      <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
+        <div class="max-w-2xl reveal">
+          <p class="text-xs tracking-[0.25em] uppercase text-white/70 font-bold">Social Proof</p>
+          <h2 class="mt-3 font-display text-3xl sm:text-4xl text-white tracking-tight">
+            The kind of experience you’ll want to repeat
+          </h2>
+          <p class="mt-4 text-white/75 leading-relaxed">
+            A premium salon experience is felt in the details: calm, care, and a finished look that feels unmistakably you.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-5 lg:gap-6">
+          <!-- Review 1 -->
+          <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6 sm:p-7 reveal">
+            <div class="flex items-center gap-1 text-brand-accent" aria-label="5 star rating">
+              <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+            </div>
+            <p class="mt-4 text-white leading-relaxed">
+              “The atmosphere felt instantly calm and elevated. The finishing details were immaculate—exactly the luxury look I wanted.”
+            </p>
+            <div class="mt-6 flex items-center gap-3">
+              <div class="grid h-11 w-11 place-items-center rounded-2xl bg-white/10 ring-1 ring-white/10">
+                <ion-icon name="person-outline" class="text-white text-[20px]"></ion-icon>
+              </div>
+              <div>
+                <p class="text-white font-bold text-sm">Client Review</p>
+                <p class="text-white/65 text-sm">New Jersey</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6 sm:p-7 reveal">
+            <div class="flex items-center gap-1 text-brand-accent" aria-label="5 star rating">
+              <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+            </div>
+            <p class="mt-4 text-white leading-relaxed">
+              “Polished, professional, and genuinely relaxing. I loved how clean and modern everything felt from start to finish.”
+            </p>
+            <div class="mt-6 flex items-center gap-3">
+              <div class="grid h-11 w-11 place-items-center rounded-2xl bg-white/10 ring-1 ring-white/10">
+                <ion-icon name="person-outline" class="text-white text-[20px]"></ion-icon>
+              </div>
+              <div>
+                <p class="text-white font-bold text-sm">Client Review</p>
+                <p class="text-white/65 text-sm">NJ</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 3 -->
+          <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6 sm:p-7 reveal">
+            <div class="flex items-center gap-1 text-brand-accent" aria-label="5 star rating">
+              <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+            </div>
+            <p class="mt-4 text-white leading-relaxed">
+              “Beautiful finish and a smooth, unhurried experience. The details looked photo-ready without feeling overdone.”
+            </p>
+            <div class="mt-6 flex items-center gap-3">
+              <div class="grid h-11 w-11 place-items-center rounded-2xl bg-white/10 ring-1 ring-white/10">
+                <ion-icon name="person-outline" class="text-white text-[20px]"></ion-icon>
+              </div>
+              <div>
+                <p class="text-white font-bold text-sm">Client Review</p>
+                <p class="text-white/65 text-sm">New Jersey</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-10 rounded-3xl bg-white/5 ring-1 ring-white/10 p-6 sm:p-7 reveal">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+            <div class="flex items-start gap-3">
+              <div class="grid h-12 w-12 place-items-center rounded-2xl bg-brand-accent/15 ring-1 ring-brand-accent/25">
+                <ion-icon name="chatbubble-ellipses-outline" class="text-brand-accent text-[22px]"></ion-icon>
+              </div>
+              <div>
+                <p class="text-white font-bold">Want to share feedback?</p>
+                <p class="text-white/70 text-sm">Email us your thoughts after your visit—your note helps shape the experience.</p>
+              </div>
+            </div>
+            <a href="mailto:mirabellasalon1@aol.com?subject=Feedback%20-%20Beaute%20Nail%20Spa%20Winchester%20Rd"
+               class="inline-flex h-12 items-center justify-center rounded-xl bg-brand-accent px-6 text-sm font-bold text-[#041f17] ring-1 ring-white/10 hover:bg-[#12c48b] transition-colors">
+              Email Feedback
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="bg-white">
+      <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+          <div class="max-w-2xl reveal">
+            <p class="text-xs tracking-[0.25em] uppercase text-brand-primary/70 font-bold">Gallery</p>
+            <h2 class="mt-3 font-display text-3xl sm:text-4xl text-gray-900 tracking-tight">
+              A look at the vibe
+            </h2>
+            <p class="mt-4 text-gray-700 leading-relaxed">
+              Soft light, clean finishes, and elegant detail. Save your favorite look and email it to request an appointment.
+            </p>
+          </div>
+          <div class="reveal">
+            <a href="mailto:mirabellasalon1@aol.com?subject=Gallery%20Inspiration%20-%20Beaute%20Nail%20Spa%20Winchester%20Rd"
+               class="inline-flex h-12 items-center justify-center rounded-xl bg-brand-primary px-6 text-sm font-bold text-white ring-1 ring-black/5 hover:bg-[#075a44] transition">
+              Send Inspiration
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <figure class="relative overflow-hidden rounded-3xl ring-1 ring-black/5 reveal">
+            <img src="https://images.unsplash.com/photo-1652869119567-c1acee6e6d33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwxfHxuYWlsJTIwc2Fsb25zJTIwYW5kJTIwc3BhcyUyMGdhbGxlcnl8ZW58MXwwfHx8MTc3MDg5NzM5Mnww&ixlib=rb-4.1.0&q=80&w=1080"
+                 alt="Nail spa gallery 1"
+                 class="h-64 w-full object-cover hover:scale-[1.03] transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent"></div>
+          </figure>
+
+          <figure class="relative overflow-hidden rounded-3xl ring-1 ring-black/5 reveal">
+            <img src="https://images.unsplash.com/photo-1652869122685-c7792ef56ee2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwyfHxuYWlsJTIwc2Fsb25zJTIwYW5kJTIwc3BhcyUyMGdhbGxlcnl8ZW58MXwwfHx8MTc3MDg5NzM5Mnww&ixlib=rb-4.1.0&q=80&w=1080"
+                 alt="Nail spa gallery 2"
+                 class="h-64 w-full object-cover hover:scale-[1.03] transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent"></div>
+          </figure>
+
+          <figure class="relative overflow-hidden rounded-3xl ring-1 ring-black/5 reveal">
+            <img src="https://images.unsplash.com/photo-1652869122901-8edfb87f3c35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwzfHxuYWlsJTIwc2Fsb25zJTIwYW5kJTIwc3BhcyUyMGdhbGxlcnl8ZW58MXwwfHx8MTc3MDg5NzM5Mnww&ixlib=rb-4.1.0&q=80&w=1080"
+                 alt="Nail spa gallery 3"
+                 class="h-64 w-full object-cover hover:scale-[1.03] transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent"></div>
+          </figure>
+
+          <figure class="relative overflow-hidden rounded-3xl ring-1 ring-black/5 reveal">
+            <img src="https://images.unsplash.com/photo-1595944024804-733665a112db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHw0fHxuYWlsJTIwc2Fsb25zJTIwYW5kJTIwc3BhcyUyMGdhbGxlcnl8ZW58MXwwfHx8MTc3MDg5NzM5Mnww&ixlib=rb-4.1.0&q=80&w=1080"
+                 alt="Nail spa gallery 4"
+                 class="h-64 w-full object-cover hover:scale-[1.03] transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent"></div>
+          </figure>
+        </div>
+
+        <div class="mt-8 rounded-3xl bg-brand-secondary ring-1 ring-brand-primary/10 p-6 sm:p-7 reveal">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+            <div class="flex items-start gap-3">
+              <div class="grid h-12 w-12 place-items-center rounded-2xl bg-white ring-1 ring-brand-primary/10">
+                <ion-icon name="images-outline" class="text-brand-primary text-[22px]"></ion-icon>
+              </div>
+              <div>
+                <p class="text-gray-900 font-bold">Bring a reference</p>
+                <p class="text-gray-700 text-sm">Email a screenshot or describe your desired look—minimal, bold, or softly glamorous.</p>
+              </div>
+            </div>
+            <a href="#contact" class="inline-flex h-12 items-center justify-center rounded-xl bg-brand-accent px-6 text-sm font-bold text-[#041f17] ring-1 ring-black/5 hover:bg-[#12c48b] transition-colors">
+              Request Appointment
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="bg-brand-secondary">
+      <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
+        <div class="max-w-2xl reveal">
+          <p class="text-xs tracking-[0.25em] uppercase text-brand-primary/70 font-bold">FAQ</p>
+          <h2 class="mt-3 font-display text-3xl sm:text-4xl text-gray-900 tracking-tight">
+            Quick answers, polished planning
+          </h2>
+          <p class="mt-4 text-gray-700 leading-relaxed">
+            A few essentials before you reach out. If you don’t see your question, email us.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-6">
+          <details class="group rounded-3xl bg-white ring-1 ring-black/5 p-6 reveal">
+            <summary class="cursor-pointer list-none flex items-center justify-between gap-4">
+              <span class="font-bold text-gray-900">How do I request an appointment?</span>
+              <span class="grid h-10 w-10 place-items-center rounded-2xl bg-brand-secondary ring-1 ring-brand-primary/10 text-brand-primary group-open:rotate-45 transition-transform">
+                <ion-icon name="add-outline" class="text-[22px]"></ion-icon>
+              </span>
+            </summary>
+            <p class="mt-4 text-gray-700 leading-relaxed">
+              Email <a class="font-bold text-brand-primary underline underline-offset-4" href="mailto:mirabellasalon1@aol.com">mirabellasalon1@aol.com</a>
+              with your preferred date/time and the service style you’re looking for.
+            </p>
+          </details>
+
+          <details class="group rounded-3xl bg-white ring-1 ring-black/5 p-6 reveal">
+            <summary class="cursor-pointer list-none flex items-center justify-between gap-4">
+              <span class="font-bold text-gray-900">Do you have a service list or pricing?</span>
+              <span class="grid h-10 w-10 place-items-center rounded-2xl bg-brand-secondary ring-1 ring-brand-primary/10 text-brand-primary group-open:rotate-45 transition-transform">
+                <ion-icon name="add-outline" class="text-[22px]"></ion-icon>
+              </span>
+            </summary>
+            <p class="mt-4 text-gray-700 leading-relaxed">
+              For the most accurate options, please email and describe what you want (including reference images if helpful).
+              We’ll reply with availability and next steps.
+            </p>
+          </details>
+
+          <details class="group rounded-3xl bg-white ring-1 ring-black/5 p-6 reveal">
+            <summary class="cursor-pointer list-none flex items-center justify-between gap-4">
+              <span class="font-bold text-gray-900">What should I include in my email?</span>
+              <span class="grid h-10 w-10 place-items-center rounded-2xl bg-brand-secondary ring-1 ring-brand-primary/10 text-brand-primary group-open:rotate-45 transition-transform">
+                <ion-icon name="add-outline" class="text-[22px]"></ion-icon>
+              </span>
+            </summary>
+            <ul class="mt-4 space-y-2 text-gray-700">
+              <li class="flex gap-2">
+                <ion-icon name="chevron-forward-outline" class="text-brand-primary text-[18px] mt-0.5"></ion-icon>
+                Preferred day/time windows
+              </li>
+              <li class="flex gap-2">
+                <ion-icon name="chevron-forward-outline" class="text-brand-primary text-[18px] mt-0.5"></ion-icon>
+                Service style (minimal / classic / glam)
+              </li>
+              <li class="flex gap-2">
+                <ion-icon name="chevron-forward-outline" class="text-brand-primary text-[18px] mt-0.5"></ion-icon>
+                Reference photo(s) if you have them
+              </li>
+            </ul>
+          </details>
+
+          <details class="group rounded-3xl bg-white ring-1 ring-black/5 p-6 reveal">
+            <summary class="cursor-pointer list-none flex items-center justify-between gap-4">
+              <span class="font-bold text-gray-900">Where are you located?</span>
+              <span class="grid h-10 w-10 place-items-center rounded-2xl bg-brand-secondary ring-1 ring-brand-primary/10 text-brand-primary group-open:rotate-45 transition-transform">
+                <ion-icon name="add-outline" class="text-[22px]"></ion-icon>
+              </span>
+            </summary>
+            <p class="mt-4 text-gray-700 leading-relaxed">
+              We’re listed as Beaute Nail Spa Winchester Rd in New Jersey (NJ). For directions and scheduling details,
+              please reach out via email.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section id="contact" class="relative bg-[#041f17]">
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1667207229737-0adf3c700d5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHw1fHxuYWlsJTIwc2Fsb25zfGVufDF8MHx8fDE3NzA4OTczOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+          alt="Contact background for nail salon"
+          class="h-full w-full object-cover opacity-40"
+        />
+        <div class="absolute inset-0 bg-[#041f17]/75"></div>
+        <div class="absolute inset-0 grain"></div>
+      </div>
+
+      <div class="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-6 reveal">
+            <p class="text-xs tracking-[0.25em] uppercase text-white/70 font-bold">Contact</p>
+            <h2 class="mt-3 font-display text-3xl sm:text-4xl text-white tracking-tight">
+              Ready for a refined reset?
+            </h2>
+            <p class="mt-4 text-white/75 leading-relaxed max-w-xl">
+              Send an email with your preferred time and the look you’re going for. We’ll respond with next steps.
+            </p>
+
+            <div class="mt-8 space-y-4">
+              <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+                <div class="flex items-start gap-3">
+                  <div class="grid h-12 w-12 place-items-center rounded-2xl bg-brand-accent/15 ring-1 ring-brand-accent/25">
+                    <ion-icon name="mail-outline" class="text-brand-accent text-[22px]"></ion-icon>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="text-white font-bold">Email</p>
+                    <a class="mt-1 block text-white/80 underline underline-offset-4 hover:text-white break-words"
+                       href="mailto:mirabellasalon1@aol.com">
+                      mirabellasalon1@aol.com
+                    </a>
+                    <p class="mt-2 text-sm text-white/60">Best for booking, availability, and questions.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+                <div class="flex items-start gap-3">
+                  <div class="grid h-12 w-12 place-items-center rounded-2xl bg-brand-accent/15 ring-1 ring-brand-accent/25">
+                    <ion-icon name="location-outline" class="text-brand-accent text-[22px]"></ion-icon>
+                  </div>
+                  <div>
+                    <p class="text-white font-bold">Location</p>
+                    <p class="mt-1 text-white/80">New Jersey (NJ)</p>
+                    <p class="mt-2 text-sm text-white/60">Listed as Beaute Nail Spa Winchester Rd.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action barrier card -->
+          <div class="lg:col-span-6 reveal">
+            <div class="rounded-3xl bg-white ring-1 ring-black/5 shadow-lux overflow-hidden">
+              <div class="p-6 sm:p-7">
+                <div class="flex items-center justify-between gap-4">
+                  <div>
+                    <p class="text-xs tracking-[0.25em] uppercase text-brand-primary/70 font-bold">Request</p>
+                    <h3 class="mt-2 font-display text-2xl text-gray-900">Appointment email — copy & send</h3>
+                    <p class="mt-2 text-gray-700">
+                      Tap to open your email client with a pre-filled message.
+                    </p>
+                  </div>
+                  <div class="hidden sm:grid h-12 w-12 place-items-center rounded-2xl bg-brand-secondary ring-1 ring-brand-primary/10">
+                    <ion-icon name="paper-plane-outline" class="text-brand-primary text-[22px]"></ion-icon>
+                  </div>
+                </div>
+
+                <div class="mt-6 rounded-2xl bg-brand-secondary ring-1 ring-brand-primary/10 p-4">
+                  <p class="text-xs font-bold tracking-[0.2em] uppercase text-brand-primary/70">Template</p>
+                  <pre class="mt-3 whitespace-pre-wrap break-words text-sm text-gray-800 font-sans leading-relaxed">Hi Beaute Nail Spa Winchester Rd,
+
+I’d like to request an appointment.
+Preferred date/time:
+Service style:
+Reference image (optional):
+
+Thank you!</pre>
+                </div>
+
+                <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <a class="inline-flex h-12 items-center justify-center rounded-xl bg-brand-accent px-6 text-sm font-bold text-[#041f17] ring-1 ring-black/5 hover:bg-[#12c48b] transition-colors"
+                     href="mailto:mirabellasalon1@aol.com?subject=Appointment%20Request%20-%20Beaute%20Nail%20Spa%20Winchester%20Rd&body=Hi%20Beaute%20Nail%20Spa%20Winchester%20Rd%2C%0A%0AI%E2%80%99d%20like%20to%20request%20an%20appointment.%0APreferred%20date%2Ftime%3A%0AService%20style%3A%0AReference%20image%20(optional)%3A%0A%0AThank%20you!"
+                  >
+                    Email This Request
+                  </a>
+                  <a class="inline-flex h-12 items-center justify-center rounded-xl bg-brand-primary px-6 text-sm font-bold text-white ring-1 ring-black/5 hover:bg-[#075a44] transition"
+                     href="#services">
+                    Review Services
+                  </a>
+                </div>
+
+                <p class="mt-5 text-xs text-gray-600">
+                  Note: This page uses mailto links only (no form submission).
+                </p>
+              </div>
+
+              <!-- Decorative strip -->
+              <div class="h-2 bg-gradient-to-r from-brand-primary via-brand-accent to-brand-primary"></div>
+            </div>
+
+            <!-- Map (no invented address; provide state map) -->
+            <div class="mt-6 rounded-3xl overflow-hidden ring-1 ring-white/10 bg-white/5">
+              <div class="p-4 border-b border-white/10">
+                <p class="text-white font-bold text-sm flex items-center gap-2">
+                  <ion-icon name="map-outline" class="text-[18px] text-brand-accent"></ion-icon>
+                  Map
+                </p>
+                <p class="mt-1 text-white/65 text-sm">New Jersey (NJ)</p>
+              </div>
+              <div class="aspect-[16/10] w-full">
+                <iframe
+                  title="Map of New Jersey"
+                  class="h-full w-full"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps?q=New%20Jersey&output=embed">
+                </iframe>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#031811] text-white">
+      <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+          <div class="md:col-span-5">
+            <div class="flex items-center gap-3">
+              <div class="grid h-10 w-10 place-items-center rounded-xl bg-white/10 ring-1 ring-white/10">
+                <ion-icon name="sparkles-outline" class="text-white text-[20px]"></ion-icon>
+              </div>
+              <div>
+                <p class="font-display text-lg">Beaute Nail Spa Winchester Rd</p>
+                <p class="text-white/60 text-sm">Nail salons and spas · NJ</p>
+              </div>
+            </div>
+            <p class="mt-4 text-white/70 text-sm leading-relaxed max-w-md">
+              Elegant, luxury-forward nail and spa experience—crafted for calm, comfort, and a refined finish.
+            </p>
+          </div>
+
+          <div class="md:col-span-4">
+            <p class="text-sm font-bold text-white/90">Explore</p>
+            <div class="mt-3 grid grid-cols-2 gap-2">
+              <a class="h-11 inline-flex items-center rounded-xl px-3 text-sm text-white/75 hover:text-white hover:bg-white/10 transition" href="#services">Services</a>
+              <a class="h-11 inline-flex items-center rounded-xl px-3 text-sm text-white/75 hover:text-white hover:bg-white/10 transition" href="#about">About</a>
+              <a class="h-11 inline-flex items-center rounded-xl px-3 text-sm text-white/75 hover:text-white hover:bg-white/10 transition" href="#reviews">Reviews</a>
+              <a class="h-11 inline-flex items-center rounded-xl px-3 text-sm text-white/75 hover:text-white hover:bg-white/10 transition" href="#gallery">Gallery</a>
+              <a class="h-11 inline-flex items-center rounded-xl px-3 text-sm text-white/75 hover:text-white hover:bg-white/10 transition" href="#faq">FAQ</a>
+              <a class="h-11 inline-flex items-center rounded-xl px-3 text-sm text-white/75 hover:text-white hover:bg-white/10 transition" href="#contact">Contact</a>
+            </div>
+          </div>
+
+          <div class="md:col-span-3">
+            <p class="text-sm font-bold text-white/90">Contact</p>
+            <div class="mt-3 space-y-2">
+              <a class="inline-flex h-11 w-full items-center gap-2 rounded-xl bg-white/5 px-3 text-sm text-white/80 ring-1 ring-white/10 hover:bg-white/10 hover:text-white transition"
+                 href="mailto:mirabellasalon1@aol.com">
+                <ion-icon name="mail-outline" class="text-[18px] text-brand-accent"></ion-icon>
+                mirabellasalon1@aol.com
+              </a>
+              <div class="inline-flex h-11 w-full items-center gap-2 rounded-xl bg-white/5 px-3 text-sm text-white/80 ring-1 ring-white/10">
+                <ion-icon name="location-outline" class="text-[18px] text-brand-accent"></ion-icon>
+                New Jersey (NJ)
+              </div>
+            </div>
+
+            <p class="mt-4 text-xs text-white/55">
+              License # (if applicable): Not provided.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <p class="text-xs text-white/55">© <span id="year"></span> Beaute Nail Spa Winchester Rd. All rights reserved.</p>
+          <a href="#top" class="inline-flex h-11 items-center justify-center rounded-xl bg-white/5 px-4 text-xs font-bold text-white/80 ring-1 ring-white/10 hover:bg-white/10 hover:text-white transition">
+            Back to top
+          </a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+
+    function setExpanded(state) {
+      btn.setAttribute('aria-expanded', String(state));
+      const icon = btn.querySelector('ion-icon');
+      icon.setAttribute('name', state ? 'close-outline' : 'menu-outline');
+    }
+
+    btn?.addEventListener('click', () => {
+      const isHidden = menu.classList.contains('hidden');
+      menu.classList.toggle('hidden');
+      setExpanded(isHidden);
+    });
+
+    // Close mobile menu on navigation click
+    menu?.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', () => {
+        if (!menu.classList.contains('hidden')) {
+          menu.classList.add('hidden');
+          setExpanded(false);
+        }
+      });
+    });
+
+    // Smooth scroll offset for sticky header
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const href = link.getAttribute('href');
+        if (!href || href === '#') return;
+        const el = document.querySelector(href);
+        if (!el) return;
+        e.preventDefault();
+
+        const headerOffset = 72; // ~ sticky header height
+        const rect = el.getBoundingClientRect();
+        const offsetTop = window.pageYOffset + rect.top - headerOffset;
+
+        window.scrollTo({ top: offsetTop, behavior: 'smooth' });
+      });
+    });
+
+    // Reveal on scroll (CSS transitions only)
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('is-inview');
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
